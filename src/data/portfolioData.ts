@@ -235,6 +235,24 @@ export const PROJECTS: ProjectItem[] = [
     imageSrc: '/src/assets/images/project_spatial_whiteboard_1796497341655.jpg',
     imageAlt: 'Overhead view of a digital tablet displaying the DraftGrid geometric architecture canvas',
   },
+  
+  {
+    id: 'internship-offer-analyzer',
+    index: '05',
+    title: 'Fake Internship Offer Analyzer',
+    subtitle: 'Internship Offer Analyzer',
+    category: 'Full-Stack',
+    year: '2026',
+    summary: 'A tool to help students identify potentially fake internship offers.',
+    architectureNote: 'Web application for analyzing internship offers.',
+    impactMetric: 'Internship offer verification',
+    techStack: [],
+    liveUrl: 'https://fake-internship-offer-analyzer-3p6b.vercel.app/',
+    repoUrl: 'https://github.com/shaikashik1611-gif/fake-internship-offer-analyzer-',
+    imageSrc: '/src/assets/images/project_spatial_whiteboard_1796497341655.jpg',
+    imageAlt: 'Fake Internship Offer Analyzer',
+  },
+
 ];
 
 export const EXPERIENCE: ExperienceEntry[] = [
